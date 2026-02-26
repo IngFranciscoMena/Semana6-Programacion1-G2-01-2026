@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClasesNivelesDeAcceso/ClasesNivelesDeAcceso.csproj" />
+  <Project Path="SistemaBancario/SistemaBancario.csproj" />
+</Solution>
